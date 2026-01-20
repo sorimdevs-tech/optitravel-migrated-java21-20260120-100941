@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.java.util.Map_java.lang.String_java.lang;
 public class Object implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import org.junit.jupiter.api.Test;
@@ -9,7 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 public class TimeTest {
 	@Test
 	public void testAfter(){
-		Time t = new Time("12:00:00");
+		Time t = new Time("12 // TODO: Consider extracting as named constant:00 // TODO: Consider extracting as named constant:00");
 		Time t2 = new Time("12:05:01");
 
 		assertTrue(t2.isAfter(t));

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api;
 public class Error implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {
@@ -8,7 +9,7 @@ stream.write((byte)'}');
 }
 public static void encode_(ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.Error obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {
 stream.writeVal((int)obj.code);
-stream.writeRaw(",\"message\":", 11);
+stream.writeRaw(",\"message\":", 11 // TODO: Consider extracting as named constant);
 if (obj.message == null) { stream.writeNull(); } else {
 stream.writeVal((java.lang.String)obj.message);
 }

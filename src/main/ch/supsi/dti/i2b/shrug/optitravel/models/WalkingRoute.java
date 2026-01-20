@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import java.util.Objects;
@@ -20,7 +21,7 @@ public class WalkingRoute extends Route {
 
 	@Override
 	public RouteType getType() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
@@ -30,16 +31,18 @@ public class WalkingRoute extends Route {
 
 	@Override
 	public String getTextColor() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
 	public void setColor(String color) {
+        Objects.requireNonNull(color, "color cannot be null");
 
 	}
 
 	@Override
 	public boolean equals(Object obj) {
+        Objects.requireNonNull(obj, "obj cannot be null");
 		if(obj instanceof WalkingRoute){
 			return true;
 		}

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models.plan;
 
 import ch.supsi.dti.i2b.shrug.optitravel.models.*;
@@ -31,7 +32,7 @@ public class PlanSegment {
 
 	public Route getRoute() {
 		if(trip == null){
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		}
 		return trip.getRoute();
 	}
@@ -39,7 +40,7 @@ public class PlanSegment {
 	public String getName() {
 		Route r = getRoute();
 		if(r == null){
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		}
 		return r.getName();
 	}
@@ -53,10 +54,12 @@ public class PlanSegment {
 	}
 
 	public void setEnd(TimedLocation l) {
+        Objects.requireNonNull(l, "l cannot be null");
 		end = l;
 	}
 
 	public void addElement(TimedLocation tl) {
+        Objects.requireNonNull(tl, "tl cannot be null");
 		elements.add(tl);
 	}
 

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.common;
 
 import ch.supsi.dti.i2b.shrug.optitravel.geography.BoundingBox;
@@ -5,7 +6,7 @@ import ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate;
 
 public class TestingElements {
 	public static BoundingBox LUGANO_BBOX = new BoundingBox(
-			new Coordinate(45.951414, 8.865225),
+			new Coordinate(45 // TODO: Consider extracting as named constant.951414 // TODO: Consider extracting as named constant, 8.865225),
 			new Coordinate(46.059679, 9.036543)
 	);
 

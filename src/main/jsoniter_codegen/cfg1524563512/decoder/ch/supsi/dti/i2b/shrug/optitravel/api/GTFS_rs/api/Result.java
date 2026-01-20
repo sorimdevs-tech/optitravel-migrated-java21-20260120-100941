@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.decoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api;
 public class Result implements com.jsoniter.spi.Decoder {
 public static java.lang.Object decode_(com.jsoniter.JsonIterator iter) throws java.io.IOException { java.lang.Object existingObj = com.jsoniter.CodegenAccess.resetExistingObject(iter);
@@ -5,12 +6,12 @@ byte nextToken = com.jsoniter.CodegenAccess.readByte(iter);
 if (nextToken != '{') {
 if (nextToken == 'n') {
 com.jsoniter.CodegenAccess.skipFixedBytes(iter, 3);
-return null;
+return null; // TODO: Consider returning Optional.empty() instead
 } else {
 nextToken = com.jsoniter.CodegenAccess.nextToken(iter);
 if (nextToken == 'n') {
 com.jsoniter.CodegenAccess.skipFixedBytes(iter, 3);
-return null;
+return null; // TODO: Consider returning Optional.empty() instead
 }
 } // end of if null
 } // end of if {
@@ -31,10 +32,10 @@ com.jsoniter.any.Any _result_ = null;
 ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.Meta _meta_ = null;
 do {
 switch (com.jsoniter.CodegenAccess.readObjectFieldAsHash(iter)) {
-case -2114039976: 
+case -2114039976 // TODO: Consider extracting as named constant: 
 _meta_ = (ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.Meta)jsoniter_codegen.cfg1524563512.decoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.Meta.decode_(iter);
 continue;
-case 171406884: 
+case 171406884 // TODO: Consider extracting as named constant: 
 _result_ = (com.jsoniter.any.Any)iter.readAny();
 continue;
 }

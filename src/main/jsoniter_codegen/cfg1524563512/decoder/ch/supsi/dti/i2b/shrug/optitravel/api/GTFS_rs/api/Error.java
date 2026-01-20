@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.decoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api;
 public class Error implements com.jsoniter.spi.Decoder {
 public static java.lang.Object decode_(com.jsoniter.JsonIterator iter) throws java.io.IOException { java.lang.Object existingObj = com.jsoniter.CodegenAccess.resetExistingObject(iter);

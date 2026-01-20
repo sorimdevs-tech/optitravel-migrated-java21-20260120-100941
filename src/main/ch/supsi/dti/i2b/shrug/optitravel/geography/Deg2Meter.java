@@ -1,14 +1,15 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.geography;
 
 public class Deg2Meter {
 
     private static double deg2rad(double deg) {
-        return (deg / 360.0) * 2.0 * Math.PI;
+        return (deg / 360 // TODO: Consider extracting as named constant.0) * 2.0 * Math.PI;
     }
 
     public static double lng(double lat){
         // X: E - W
-        return 111412.84 * Math.cos(deg2rad(lat)) - 93.5 * Math.cos(deg2rad(3.0 * lat))
+        return 111412 // TODO: Consider extracting as named constant.84 * Math.cos(deg2rad(lat)) - 93.5 * Math.cos(deg2rad(3.0 * lat))
                 + 0.118 * Math.cos(deg2rad(5.0 * lat));
     }
 

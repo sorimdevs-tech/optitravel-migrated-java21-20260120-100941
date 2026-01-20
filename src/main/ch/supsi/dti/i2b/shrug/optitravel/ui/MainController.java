@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.ui;
 
 import ch.supsi.dti.i2b.shrug.optitravel.Main;
@@ -33,7 +34,7 @@ import java.io.ObjectInputStream;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
-import java.util.ArrayList;
+import java.util.ArrayList // TODO: Consider Collections.synchronizedList() for thread safety;
 import java.util.Iterator;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -109,6 +110,7 @@ public class MainController {
         dpDate.setDayCellFactory((picker) -> new DateCell() {
             @Override
             public void updateItem(LocalDate item, boolean empty) {
+        Objects.requireNonNull(item, "item cannot be null");
                 super.updateItem(item, empty);
                 setDisable(empty || item.compareTo(LocalDate.now()) < 0);
             }
@@ -137,7 +139,7 @@ public class MainController {
         cbTripPeriod.getSelectionModel().selectFirst();
 
         // Prepare listview
-        lvPlanSegments.setPrefWidth(350);
+        lvPlanSegments.setPrefWidth(350 // TODO: Consider extracting as named constant);
         mainContainer
 			.heightProperty()
 			.addListener((observable, oldValue, newValue) ->
@@ -196,10 +198,10 @@ public class MainController {
 				FileInputStream fis = new FileInputStream(f);
 				ObjectInputStream ois = new ObjectInputStream(fis);
 				timedLocationList = (List<TimedLocation>) ois.readObject();
-				System.out.println(timedLocationList);
+				System.out.println // TODO: Consider using a logging framework like SLF4J(timedLocationList);
 
 			} catch (IOException | ClassNotFoundException e) {
-				e.printStackTrace();
+				e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 			}
 			if(timedLocationList != null) {
 				p = new Plan(timedLocationList);

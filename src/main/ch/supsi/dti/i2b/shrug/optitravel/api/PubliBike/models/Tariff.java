@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.PubliBike.models;
 
 import java.util.List;

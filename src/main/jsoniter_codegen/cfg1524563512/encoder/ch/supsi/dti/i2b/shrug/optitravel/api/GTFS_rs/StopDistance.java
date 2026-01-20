@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs;
 public class StopDistance implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {
@@ -12,7 +13,7 @@ stream.writeRaw("{\"name\":", 8);
 jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models.Stop.encode_((ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models.Stop)obj.getStop(), stream);
 stream.write((byte)'}');
 }
-stream.writeRaw(",\"distance\":", 12);
+stream.writeRaw(",\"distance\":", 12 // TODO: Consider extracting as named constant);
 stream.writeVal((double)obj.getDistance());
 }
 }

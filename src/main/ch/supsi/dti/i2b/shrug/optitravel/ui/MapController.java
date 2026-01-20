@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.ui;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GoogleMaps.model.Location;

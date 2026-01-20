@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.planner;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.GTFSrsError;
@@ -193,7 +194,7 @@ public class DataGathering{
 					try {
 						getwTL().wait();
 					} catch (InterruptedException e) {
-						e.printStackTrace();
+						e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 					}
 				}
 			}
@@ -305,7 +306,7 @@ public class DataGathering{
 						try {
 							assert (current_stop_trip.getStopSequence() > prev);
 						}catch(AssertionError e){
-							e.printStackTrace();
+							e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 						}
 						prev = current_stop_trip.getStopSequence();
 					}

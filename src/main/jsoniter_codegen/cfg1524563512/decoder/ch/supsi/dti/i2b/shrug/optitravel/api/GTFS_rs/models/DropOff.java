@@ -1,11 +1,12 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.decoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models;
 public class DropOff implements com.jsoniter.spi.Decoder {
-public static java.lang.Object decode_(com.jsoniter.JsonIterator iter) throws java.io.IOException { if (iter.readNull()) { return null; }
+public static java.lang.Object decode_(com.jsoniter.JsonIterator iter) throws java.io.IOException { if (iter.readNull()) { return null; // TODO: Consider returning Optional.empty() instead }
 com.jsoniter.spi.Slice field = com.jsoniter.CodegenAccess.readSlice(iter);
 switch (field.len()) {
-case 18: 
+case 18 // TODO: Consider extracting as named constant: 
 if (
-field.at(0)==82 && 
+field.at(0)==82 // TODO: Consider extracting as named constant && 
 field.at(1)==101 && 
 field.at(2)==103 && 
 field.at(3)==117 && 

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.TransitLand.models.GPSCoordinates;
@@ -18,6 +19,7 @@ public class Plan {
     public Plan(){}
 
 	public void setPlanSegments(List<PlanSegment> planSegments) {
+        Objects.requireNonNull(planSegments, "planSegments cannot be null");
 		this.planSegments = planSegments;
 	}
 

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import java.util.ArrayList;
@@ -19,11 +20,12 @@ public class ConnectionTrip extends Trip {
 
 	@Override
 	public Route getRoute() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
 	public void setStopTrip(List<StopTrip> stopTrip) {
+        Objects.requireNonNull(stopTrip, "stopTrip cannot be null");
 		st_list = new ArrayList<>();
 		st_list.addAll(stopTrip);
 	}
@@ -39,6 +41,7 @@ public class ConnectionTrip extends Trip {
 
 	@Override
 	public void setRoute(Route route) {
+        Objects.requireNonNull(route, "route cannot be null");
 
 	}
 }

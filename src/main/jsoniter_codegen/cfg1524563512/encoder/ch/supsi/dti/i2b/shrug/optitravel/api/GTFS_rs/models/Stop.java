@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models;
 public class Stop implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {
@@ -12,7 +13,7 @@ stream.writeVal((java.lang.String)obj.getName());
 }
 stream.writeRaw(",\"type\":", 8);
 stream.writeVal((int)obj.getType());
-stream.writeRaw(",\"coordinate\":", 14);
+stream.writeRaw(",\"coordinate\":", 14 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant);
 if (obj.getCoordinate() == null) { stream.writeNull(); } else {
 stream.writeRaw("{\"lat\":", 7);
 jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate.encode_((ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate)obj.getCoordinate(), stream);

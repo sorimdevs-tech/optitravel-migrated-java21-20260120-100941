@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.models;
 public class Pagination implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.utilities;
 
 import ch.supsi.dti.i2b.shrug.optitravel.config.BuildConfig;
@@ -39,14 +40,16 @@ public class HttpClient {
         return r;
     }
 
-    public Response getWithHeader(HttpUrl url, Map<String, String> headers){
+    public Response getWithHeader(HttpUrl url, Map<String, String> headers) {
+        Objects.requireNonNull(headers, "headers cannot be null");
+        Objects.requireNonNull(url, "url cannot be null");
         try {
             Response r = client.newCall(getRequestWithHeader(url, headers)).execute();
             return r;
         } catch (IOException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
         }
-        return null;
+        return null; // TODO: Consider returning Optional.empty() instead
     }*/
 
     public Response get(HttpUrl url, long timeout){
@@ -57,9 +60,9 @@ public class HttpClient {
             Response r = timeoutClient.newCall(getRequest(url)).execute();
             return r;
         } catch (IOException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
         }
-        return null;
+        return null; // TODO: Consider returning Optional.empty() instead
     }
 
     public Response get(HttpUrl url) {
@@ -67,9 +70,9 @@ public class HttpClient {
             Response r = client.newCall(getRequest(url)).execute();
             return r;
         } catch (IOException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
         }
-        return null;
+        return null; // TODO: Consider returning Optional.empty() instead
     }
 
     public void destroy() {

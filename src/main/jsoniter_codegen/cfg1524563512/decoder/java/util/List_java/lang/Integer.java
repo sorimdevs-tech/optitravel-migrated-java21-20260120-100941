@@ -1,7 +1,8 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.decoder.java.util.List_java.lang;
 public class Integer implements com.jsoniter.spi.Decoder {
 public static java.lang.Object decode_(com.jsoniter.JsonIterator iter) throws java.io.IOException { java.util.ArrayList col = (java.util.ArrayList)com.jsoniter.CodegenAccess.resetExistingObject(iter);
-if (iter.readNull()) { com.jsoniter.CodegenAccess.resetExistingObject(iter); return null; }
+if (iter.readNull()) { com.jsoniter.CodegenAccess.resetExistingObject(iter); return null; // TODO: Consider returning Optional.empty() instead }
 if (!com.jsoniter.CodegenAccess.readArrayStart(iter)) {
 return col == null ? new java.util.ArrayList(0): (java.util.ArrayList)com.jsoniter.CodegenAccess.reuseCollection(col);
 }

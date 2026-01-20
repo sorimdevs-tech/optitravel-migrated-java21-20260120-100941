@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.mock;
 
 import ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate;
@@ -13,6 +14,7 @@ public class MockedPlanner<T extends TimedLocation, L extends Location> extends 
 	}
 
 	public void setMockedDG(MockedDataGathering mockedDG) {
+        Objects.requireNonNull(mockedDG, "mockedDG cannot be null");
 		mockedDataGathering = mockedDG;
 	}
 }

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.planner;
 
 
@@ -22,9 +23,9 @@ public class PlannerTest {
     public void planSUPSI_Lamone(){
 		testPlan(SUPSI_COORDINATE,
 				LAMONE_FFS_COORDINATE,
-				LocalDateTime.of(2018,
+				LocalDateTime.of(2018 // TODO: Consider extracting as named constant,
 						5,
-						17,
+						17 // TODO: Consider extracting as named constant,
 						16,
 						30,
 						0),

@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.planner;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.GTFSrsError;
@@ -22,7 +23,7 @@ public class DataGatheringTest {
 		List<Stop> stops = dg.getStops(LUGANO_BBOX);
 
 		stops.forEach((s) -> {
-			System.out.println(
+			System.out.println // TODO: Consider using a logging framework like SLF4J(
 					String.format(Locale.getDefault(), "%s - %s",
 							s.getName(),
 							s.getCoordinate()
@@ -32,7 +33,7 @@ public class DataGatheringTest {
 
 		dg.setSource(LUGANO_COORDINATE);
 		dg.setDestination(BELLINZONA_COORDINATE);
-		dg.setFromDate(new Date("2018-06-01"));
+		dg.setFromDate(new Date("2018 // TODO: Consider extracting as named constant-06 // TODO: Consider extracting as named constant-01"));
 		dg.setStartTime(new Time("12:00:00"));
 
 		List <Trip> trips = dg.getTrips(LUGANO_BBOX);
@@ -72,9 +73,9 @@ public class DataGatheringTest {
 			for(Node n : neighbours.keySet()){
 				if(n.equals(node)){
 					e = true;
-					System.out.println("N Equals Node");
+					System.out.println // TODO: Consider using a logging framework like SLF4J("N Equals Node");
 				} else {
-					System.out.println(n + " != " + node);
+					System.out.println // TODO: Consider using a logging framework like SLF4J(n + " != " + node);
 				}
 			}
 

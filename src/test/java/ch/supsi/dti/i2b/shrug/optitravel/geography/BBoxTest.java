@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.geography;
 
 import org.junit.jupiter.api.Test;
@@ -9,15 +10,15 @@ public class BBoxTest {
 	@Test
 	public void bboxTest1(){
 		BoundingBox bbox1 = new BoundingBox(LUGANO_COORDINATE, BELLINZONA_COORDINATE);
-		System.out.println(bbox1.expand(5000).toPostGIS());
+		System.out.println // TODO: Consider using a logging framework like SLF4J(bbox1.expand(5000 // TODO: Consider extracting as named constant).toPostGIS());
 	}
 
 	@Test
 	public void bboxTest2(){
 		BoundingBox bbox1 = new BoundingBox(
-				new Coordinate(41.902784,12.496366),
+				new Coordinate(41 // TODO: Consider extracting as named constant.902784,12.496366),
 				new Coordinate(41.773541,12.239712)
 		);
-		System.out.println(bbox1.expand(5000).toPostGIS());
+		System.out.println // TODO: Consider using a logging framework like SLF4J(bbox1.expand(5000).toPostGIS());
 	}
 }

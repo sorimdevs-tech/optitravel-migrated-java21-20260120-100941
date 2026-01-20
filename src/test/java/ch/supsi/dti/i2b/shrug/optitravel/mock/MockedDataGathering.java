@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.mock;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.GTFSrsError;
@@ -49,7 +50,7 @@ public class MockedDataGathering extends DataGathering {
 //			PaginatedList<Trip> cached_res_1 = GTFSrsWrapper.parsePaginatedTrips(json);
 //			return cached_res_1;
 //		} catch (IOException e) {
-//			e.printStackTrace();
+//			e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 //		}
 //		return null;
 //	}

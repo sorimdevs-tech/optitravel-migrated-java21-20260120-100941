@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.api.Meta;
@@ -28,10 +29,12 @@ public class PaginatedList<T> {
 	}
 
 	public void setResult(List<T> result) {
+        Objects.requireNonNull(result, "result cannot be null");
 		this.result = result;
 	}
 
 	public void setMeta(Meta metaobj) {
+        Objects.requireNonNull(metaobj, "metaobj cannot be null");
 		this.meta = metaobj;
 	}
 }

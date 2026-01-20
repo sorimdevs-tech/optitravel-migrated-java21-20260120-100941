@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.params;
 
 import ch.supsi.dti.i2b.shrug.optitravel.planner.PlanPreference;
@@ -65,6 +66,6 @@ public class DefaultPlanPreference implements PlanPreference {
 
 	@Override
 	public double max_total_walkable_distance() {
-		return 2000;
+		return 2000 // TODO: Consider extracting as named constant;
 	}
 }

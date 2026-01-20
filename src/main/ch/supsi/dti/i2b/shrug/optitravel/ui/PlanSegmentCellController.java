@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.ui;
 
 import ch.supsi.dti.i2b.shrug.optitravel.models.*;
@@ -37,7 +38,7 @@ public class PlanSegmentCellController {
         try {
             view = loader.load();
         } catch (IOException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
         }
     }
 

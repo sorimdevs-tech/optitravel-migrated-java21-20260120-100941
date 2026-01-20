@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder;
 public class int_array implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {

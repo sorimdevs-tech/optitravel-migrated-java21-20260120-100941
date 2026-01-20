@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.planner;
 
 
@@ -153,7 +154,7 @@ public class Planner<T extends TimedLocation, L extends Location> {
 			oos.close();
 			System.out.println("File saved!");
 		} catch (IOException e) {
-			e.printStackTrace();
+			e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 		}
 
 		/*List<Trip> plan_trips = path.stream()

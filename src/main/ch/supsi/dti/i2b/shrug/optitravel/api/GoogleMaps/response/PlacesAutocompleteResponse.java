@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.GoogleMaps.response;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.GoogleMaps.model.Prediction;

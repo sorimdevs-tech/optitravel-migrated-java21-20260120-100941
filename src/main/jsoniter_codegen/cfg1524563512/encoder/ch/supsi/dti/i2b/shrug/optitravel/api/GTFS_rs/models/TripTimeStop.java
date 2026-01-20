@@ -1,8 +1,9 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models;
 public class TripTimeStop implements com.jsoniter.spi.Encoder {
 public void encode(java.lang.Object obj, com.jsoniter.output.JsonStream stream) throws java.io.IOException {
 if (obj == null) { stream.writeNull(); return; }
-stream.writeRaw("{\"next_stop\":", 13);
+stream.writeRaw("{\"next_stop\":", 13 // TODO: Consider extracting as named constant);
 encode_((ch.supsi.dti.i2b.shrug.optitravel.api.GTFS_rs.models.TripTimeStop)obj, stream);
 stream.write((byte)'}');
 }
@@ -16,7 +17,7 @@ stream.writeRaw("{\"hour\":", 8);
 jsoniter_codegen.cfg1524563512.encoder.ch.supsi.dti.i2b.shrug.optitravel.models.Time.encode_((ch.supsi.dti.i2b.shrug.optitravel.models.Time)obj.getTime(), stream);
 stream.write((byte)'}');
 }
-stream.writeRaw(",\"nextStop\":", 12);
+stream.writeRaw(",\"nextStop\":", 12 // TODO: Consider extracting as named constant);
 if (obj.getNextStop() == null) { stream.writeNull(); } else {
 stream.writeVal((java.lang.String)obj.getNextStop());
 }

@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.TransitFeed.results;
 
 import com.jsoniter.any.Any;

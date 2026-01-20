@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.MapQuest;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.MapQuest.exceptions.MapQuestException;
@@ -52,7 +53,7 @@ public class MapQuestWrapper {
             hash = sb2.toString();
             System.out.println(String.format("Hash: %s", hash));
         } catch (NoSuchAlgorithmException e) {
-            e.printStackTrace();
+            e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
         }
 
         String tempDir = System.getProperty("java.io.tmpdir");
@@ -93,7 +94,7 @@ public class MapQuestWrapper {
                 sink.close();
                 return new Image("file:" + mapfile.getAbsolutePath());
             } catch (IOException e) {
-                e.printStackTrace();
+                e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
                 return null;
             }
         }

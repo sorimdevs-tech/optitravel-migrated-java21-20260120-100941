@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.api.TransitLand;
 
 import ch.supsi.dti.i2b.shrug.optitravel.api.TransitLand.models.*;
@@ -366,7 +367,7 @@ public class TransitLandAPIWrapper {
                         .getOperators()
                         .get(0);
             } catch (IOException e) {
-                e.printStackTrace();
+                e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
             }
             response.close();
             return operator;
@@ -393,7 +394,7 @@ public class TransitLandAPIWrapper {
                         .getStops()
                         .get(0);
             } catch (IOException e) {
-                e.printStackTrace();
+                e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
             }
             response.close();
             return stop;

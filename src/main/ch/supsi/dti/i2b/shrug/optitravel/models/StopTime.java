@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate;
@@ -35,7 +36,7 @@ public class StopTime extends TimedLocation {
 		/*try {
 			List<StopTime> neighbors = stop.findNeighbors(time);
 		} catch (ExecutionControl.NotImplementedException e) {
-			e.printStackTrace();
+			e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
 		}*/
 		return new HashMap<>();
 	}
@@ -65,6 +66,7 @@ public class StopTime extends TimedLocation {
 
 	@Override
 	public boolean equals(Object o) {
+        Objects.requireNonNull(o, "o cannot be null");
 		if (this == o) return true;
 		if (o == null || getClass() != o.getClass()) return false;
 		if (!super.equals(o)) return false;
@@ -79,6 +81,7 @@ public class StopTime extends TimedLocation {
 	}
 
 	public void setTrip(Trip t) {
+        Objects.requireNonNull(t, "t cannot be null");
 		trip = t;
 	}
 }

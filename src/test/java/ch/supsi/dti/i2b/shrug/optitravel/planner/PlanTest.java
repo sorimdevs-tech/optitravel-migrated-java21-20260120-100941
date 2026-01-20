@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.planner;
 
 import ch.supsi.dti.i2b.shrug.optitravel.models.Plan;
@@ -16,7 +17,7 @@ public class PlanTest {
 
 		List<TimedLocation> timedLocationList = (List<TimedLocation>) ois.readObject();
 		Plan p = new Plan(timedLocationList);
-		System.out.println(timedLocationList);
+		System.out.println // TODO: Consider using a logging framework like SLF4J(timedLocationList);
 	}
 
 	@Test

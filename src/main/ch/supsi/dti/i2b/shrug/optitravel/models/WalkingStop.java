@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 
 import ch.supsi.dti.i2b.shrug.optitravel.geography.Coordinate;
@@ -15,7 +16,7 @@ public class WalkingStop extends Stop {
 
 	@Override
 	public String getName() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
@@ -30,7 +31,7 @@ public class WalkingStop extends Stop {
 
 	@Override
 	public Stop getParentStop() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
@@ -39,6 +40,6 @@ public class WalkingStop extends Stop {
 	}
 
 	public List<StopTime> findNeighbors(Time time) {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 }

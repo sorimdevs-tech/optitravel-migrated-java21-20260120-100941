@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package ch.supsi.dti.i2b.shrug.optitravel.models;
 import java.util.ArrayList;
 import java.util.List;
@@ -44,20 +45,23 @@ public class WalkingTrip extends Trip {
 
 	@Override
 	public void setStopTrip(List<StopTrip> stopTrip) {
+        Objects.requireNonNull(stopTrip, "stopTrip cannot be null");
 	}
 
 	@Override
 	public String getHeadSign() {
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	@Override
 	public void setRoute(Route route) {
+        Objects.requireNonNull(route, "route cannot be null");
 
 	}
 
 	@Override
 	public boolean equals(Object obj) {
+        Objects.requireNonNull(obj, "obj cannot be null");
 		if(!(obj instanceof WalkingTrip)){
 			return false;
 		}
